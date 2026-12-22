@@ -8,6 +8,7 @@
 2. 打开 SillyTavern，点击“扩展”图标，进入“安装扩展”。
 3. 填入仓库地址，例如 `https://github.com/OWNER/REPO`；需要时可在可选字段指定分支或标签。
 4. 安装完成后刷新酒馆，在扩展列表中启用“Dubias 模型路由检测”。
+5. 直接安装方法，在安装扩展程序里直接填入https://github.com/qihanggao93-commits/Dubias-SillyTavern即可
 
 扩展面板使用酒馆原生的 `inline-drawer`：点击标题栏即可展开或收起，按钮和结果区会适应窄屏宽度。
 
