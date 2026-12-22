@@ -1,0 +1,9 @@
+{
+  "display_name": "Dubias 模型路由检测",
+  "js": "index.js",
+  "css": "style.css",
+  "author": "Dubias",
+  "version": "0.2.1",
+  "license": "MIT",
+  "homePage": "https://github.com/Ikaleio/dubias"
+}

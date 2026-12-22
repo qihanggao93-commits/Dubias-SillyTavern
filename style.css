@@ -1,0 +1,440 @@
+.dubias-st-panel {
+  --dubias-accent: var(--SmartThemeQuoteColor, #d39b42);
+  margin: 0.75rem 0;
+}
+
+.dubias-st-header {
+  gap: 0.5rem;
+  min-height: 2.25rem;
+}
+
+#extensions_settings2 .dubias-st-panel .dubias-st-header {
+  padding: 5px 8px;
+}
+
+.dubias-st-header-main {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.dubias-st-header-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 1.7rem;
+  height: 1.7rem;
+  border: 1px solid var(--SmartThemeBorderColor, #555);
+  border-radius: 50%;
+  background: var(--SmartThemeBlurTintColor, rgba(128, 128, 128, 0.08));
+  color: var(--SmartThemeQuoteColor, #d39b42);
+  font-size: 0.84rem;
+}
+
+.dubias-st-header-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+  line-height: 1.25;
+}
+
+.dubias-st-header-copy b,
+.dubias-st-header-copy small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dubias-st-header-copy b {
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.dubias-st-header-copy small {
+  font-size: 0.72rem;
+  font-weight: 400;
+  opacity: 0.64;
+}
+
+.dubias-st-header-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex: 0 0 auto;
+}
+
+.dubias-st-badge {
+  padding: 0.12rem 0.42rem;
+  border: 1px solid var(--SmartThemeBorderColor, #555);
+  border-radius: 999px;
+  background: var(--SmartThemeBlurTintColor, rgba(128, 128, 128, 0.08));
+  font-size: 0.69rem;
+  line-height: 1.35;
+  white-space: nowrap;
+  opacity: 0.84;
+}
+
+.dubias-st-badge[data-state="neutral"] {
+  color: #8fcfb0;
+}
+
+.dubias-st-badge[data-state="running"] {
+  color: var(--SmartThemeQuoteColor, #d39b42);
+}
+
+.dubias-st-badge[data-state="success"] {
+  color: #79ca9e;
+}
+
+.dubias-st-badge[data-state="warning"] {
+  color: #e0ad61;
+}
+
+.dubias-st-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 0.55rem 0.15rem 0.1rem;
+}
+
+.dubias-st-description {
+  margin: 0;
+  font-size: 0.83rem;
+  line-height: 1.55;
+  opacity: 0.78;
+}
+
+.dubias-st-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+}
+
+.dubias-st-panel .dubias-st-run {
+  flex: 0 0 auto;
+  width: auto;
+  max-width: 100%;
+  margin: 0;
+  padding: 5px 10px;
+  gap: 0.45rem;
+  white-space: nowrap;
+  line-height: 1.3;
+}
+
+.dubias-st-panel .dubias-st-run:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.dubias-st-status-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+  min-width: 0;
+}
+
+.dubias-st-status-dot {
+  flex: 0 0 auto;
+  width: 0.42rem;
+  height: 0.42rem;
+  margin-top: 0.42rem;
+  border-radius: 50%;
+  background: var(--dubias-accent);
+  opacity: 0.75;
+}
+
+.dubias-st-status {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  opacity: 0.8;
+}
+
+.dubias-st-results {
+  --dubias-card-accent: var(--dubias-accent);
+  display: grid;
+  gap: 0.65rem;
+}
+
+.dubias-st-results:empty {
+  display: none;
+}
+
+.dubias-st-result-card {
+  padding: 0.75rem 0.85rem;
+  border: 1px solid var(--SmartThemeBorderColor, #555);
+  border-left: 3px solid var(--dubias-card-accent);
+  border-radius: 8px;
+  background: var(--SmartThemeBlurTintColor, rgba(128, 128, 128, 0.08));
+}
+
+.dubias-st-results[data-kind="success"] {
+  --dubias-card-accent: #55a878;
+}
+
+.dubias-st-results[data-kind="warning"] {
+  --dubias-card-accent: #d39b42;
+}
+
+.dubias-st-results[data-kind="info"] {
+  --dubias-card-accent: var(--SmartThemeQuoteColor, #7aa);
+}
+
+.dubias-st-result-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+}
+
+.dubias-st-result-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 1.35rem;
+  height: 1.35rem;
+  margin-top: 0.02rem;
+  border-radius: 50%;
+  background: var(--SmartThemeBlurTintColor, rgba(128, 128, 128, 0.08));
+  color: var(--dubias-card-accent);
+  font-size: 0.7rem;
+}
+
+.dubias-st-result-title {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.45;
+  opacity: 0.86;
+}
+
+.dubias-st-result-model {
+  margin: 0.42rem 0 0.28rem;
+  font-size: 1.14rem;
+  font-weight: 700;
+  line-height: 1.32;
+  overflow-wrap: anywhere;
+}
+
+.dubias-st-result-explanation,
+.dubias-st-result-warning {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
+.dubias-st-result-explanation {
+  opacity: 0.82;
+}
+
+.dubias-st-result-warning {
+  margin-top: 0.35rem;
+  color: #e0ad61;
+  font-size: 0.78rem;
+}
+
+.dubias-st-details {
+  margin-top: 0.65rem;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--SmartThemeBorderColor, #555);
+}
+
+.dubias-st-details summary {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0.2rem 0;
+  cursor: pointer;
+  list-style: none;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.4;
+  opacity: 0.88;
+}
+
+.dubias-st-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.dubias-st-details-chevron {
+  margin-left: auto;
+  font-size: 0.7rem;
+  opacity: 0.7;
+  transition: transform var(--animation-duration-2x, 0.2s ease);
+}
+
+.dubias-st-details[open] .dubias-st-details-chevron {
+  transform: rotate(90deg);
+}
+
+.dubias-st-detail-section {
+  margin-top: 0.7rem;
+}
+
+.dubias-st-detail-heading {
+  margin: 0 0 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.45;
+  opacity: 0.78;
+}
+
+.dubias-st-ranking {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dubias-st-rank {
+  display: grid;
+  grid-template-columns: 1.35rem minmax(0, 1fr);
+  align-items: start;
+  gap: 0.45rem;
+}
+
+.dubias-st-rank-index {
+  display: grid;
+  place-items: center;
+  width: 1.35rem;
+  height: 1.35rem;
+  border: 1px solid var(--SmartThemeBorderColor, #555);
+  border-radius: 50%;
+  background: var(--SmartThemeBlurTintColor, rgba(128, 128, 128, 0.08));
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1;
+  opacity: 0.85;
+}
+
+.dubias-st-rank-body {
+  min-width: 0;
+}
+
+.dubias-st-rank-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.45rem;
+}
+
+.dubias-st-rank-name {
+  min-width: 0;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.dubias-st-rank-score {
+  flex: 0 0 auto;
+  font-size: 0.72rem;
+  line-height: 1.4;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.72;
+}
+
+.dubias-st-rank-sub {
+  margin-top: 0.08rem;
+  font-size: 0.72rem;
+  line-height: 1.4;
+  opacity: 0.6;
+}
+
+.dubias-st-rank-track {
+  height: 3px;
+  margin-top: 0.3rem;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--SmartThemeBlurTintColor, rgba(128, 128, 128, 0.12));
+}
+
+.dubias-st-rank-fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--dubias-card-accent);
+  opacity: 0.85;
+}
+
+.dubias-st-samples {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.77rem;
+  line-height: 1.45;
+}
+
+.dubias-st-sample {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.4rem;
+  opacity: 0.82;
+}
+
+.dubias-st-sample > i {
+  flex: 0 0 auto;
+  width: 0.9rem;
+  margin-top: 0.2rem;
+  text-align: center;
+  font-size: 0.7rem;
+}
+
+.dubias-st-sample[data-ok="true"] > i {
+  color: #6fc38f;
+}
+
+.dubias-st-sample[data-ok="false"] > i,
+.dubias-st-sample[data-ok="partial"] > i {
+  color: #d39b42;
+}
+
+.dubias-st-detail-note {
+  margin: 0.65rem 0 0;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  opacity: 0.65;
+}
+
+.dubias-st-caution {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+  margin: 0.1rem 0 0;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--SmartThemeBorderColor, #555);
+  font-size: 0.74rem;
+  line-height: 1.55;
+  opacity: 0.68;
+}
+
+.dubias-st-caution > i {
+  flex: 0 0 auto;
+  margin-top: 0.22rem;
+  font-size: 0.7rem;
+}
+
+.dubias-st-header:focus-visible,
+.dubias-st-run:focus-visible,
+.dubias-st-details summary:focus-visible {
+  outline: 2px solid var(--SmartThemeQuoteColor, #d39b42);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dubias-st-details-chevron {
+    transition: none;
+  }
+}
