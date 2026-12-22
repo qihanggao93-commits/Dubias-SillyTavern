@@ -24,7 +24,7 @@
 
 ## 来源、许可与声明
 
-本项目基于 [Ikaleio/dubias](https://github.com/Ikaleio/dubias)（MIT License，`Copyright (c) 2026 xqy2006`）及其 SillyTavern 扩展二改版本整理。原始算法、题目生成、参考库、检测器数据与评分逻辑来自上游；本仓库的修改集中在酒馆原生面板、交互布局和 GitHub 安装格式。
+本项目基于 [Ikaleio/dubias](https://github.com/Ikaleio/dubias)（MIT License，`Copyright (c) 2026 xqy2006`）。原始算法、题目生成、参考库、检测器数据与评分逻辑来自上游；本仓库的修改集中在酒馆原生面板、交互布局和 GitHub 安装格式。
 
 - [LICENSE](./LICENSE)：保留上游 MIT 许可证原文与版权声明。
 - [NOTICE.md](./NOTICE.md)：上游归属、原扩展署名、本仓库修改范围及上游结果免责声明。
