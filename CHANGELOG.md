@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.2
+
+- Updated the bundled Dubias reference database from upstream commit `cf93e0b`.
+- Reference bank now contains 89 models (added `kimi-k3.2-flash`) with build timestamp `2026-12-22T07:32:45.044Z`.
+- Replaced `data/shared_detector.bin` with the matching upstream detector artifact.
+
 ## 0.2.1
 
 - Added the upstream MIT license (`LICENSE`) with the original copyright notice.
